@@ -1,0 +1,41 @@
+###Exercise 1 (No Coding Yet)
+
+Answer these questions in your own words. Don't worry about being perfect—I'll help refine your understanding.
+
+1.What is the difference between a browser and a server?
+> A browser is where request are being made and a server receives the request and sends responses back to the browser. the difference is browser makes a request while the server sends response.
+>>A browser is a program (Chrome, Firefox, Edge, Safari) that lets users interact with websites. It creates HTTP requests, receives responses, and displays webpages.
+A server is a computer (or software running on a computer) that listens for requests, processes them, and sends back responses.
+*2*.Why do we need DNS?
+> Domain naming system gives us the IP address of what the request made 
+>>DNS translates a human-friendly domain name into an IP address.
+3.What is an HTTP request?
+> http request is what is gotten from the browser
+>>An HTTP request is a message the browser sends to a server asking for a resource, such as a webpage, an image, or data.
+4.What is an HTTP response?
+> it is what the server sends back to the browser
+>>The response usually contains:a status code (like 200 OK or 404 Not Found)
+headers (extra information) the response body (HTML, JSON, images, etc.)
+5.If a website had HTML but no CSS, what would it look like?
+> it will look a house without painting
+
+6.If a website had HTML and CSS but no JavaScript, what could and couldn't it do?
+> the website will not be able to perform some actions
+>>It can:
+display text
+display images
+show buttons
+use layouts
+look beautiful
+
+It cannot:
+update content without reloading
+validate forms in the browser
+create interactive menus
+build dynamic interfaces
+fetch data from APIs without reloading the page
+
+Think of it like a beautiful photograph—it looks nice, but nothing reacts when you interact with it.
+
+7.Where does a Go backend fit into the request–response cycle?
+> go backend receives the request and process it and prepare the response to return the browser through server
